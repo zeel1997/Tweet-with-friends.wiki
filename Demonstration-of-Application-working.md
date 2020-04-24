@@ -1,5 +1,5 @@
 # 1. Home Screen of the Application
-
+![](images/friendstweet.png)
 # 2. Textbox of the message box
 
 # 3. All Tweets List
