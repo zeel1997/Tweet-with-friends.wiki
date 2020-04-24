@@ -1,1 +1,1 @@
-.
+JavaDoc URL:- http://csweb01.csueastbay.edu/~bj8365/JavaDoc/
