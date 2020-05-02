@@ -2,7 +2,7 @@
 ![Github Screenshot](https://github.com/zeel1997/Tweet-with-friends/blob/master/Screenshot%20(59).png)
 
 ## Screen shot showing history of commits
-
+![History of commits](https://github.com/zeel1997/Tweet-with-friends/blob/master/Screenshot%20(60).png)
 
 ### List EACH java or jsp file you created give a description of what it does (list filename=description) : 
  1) direct_tweets.jsp : 
